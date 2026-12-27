@@ -50,24 +50,19 @@
 ##
 
 ```yaml
-nom: "HONFO B. Sylvestre"
-localisation: "Cotonou, Bénin"
-poste_actuel: "Développeur web et mobile (Flutter)"
-formation:
-  - "Développeur et Designer Autodidacte"
-  - "Licence en Informatique"
-université:
-  - "UATM Gasa Formation"
-en_cours_d_apprentissage:
-  - "Django"
-objectifs_2026:
-  - "Créer 10+ projets"
-  - "Apprendre au moins 2 à 5 nouvelles technologies"
-loisirs:
-  - "Lecture"
-  - "Cinéma"
-  - "Joue guitar"
-  - "Voyage"
+
+👨‍💻 Développeur web et mobile basé à **Cotonou, au Bénin**, je conçois des applications modernes, performantes et agréables à utiliser.
+
+### Ce que je fais
+
+- 🌐 Développement web avec **React, Next.js et Angular**
+- 📱 Applications mobiles avec **Flutter et Dart**
+- ⚙️ Backend et API avec **NestJS, Laravel et Django**
+- 🛠️ Qualité du code, architecture logicielle et automatisation des déploiements
+
+🎓 Titulaire d’une **licence en informatique** à **UATM Gasa Formation**, je continue à apprendre en réalisant des projets.
+
+🎸 En dehors du code, j’aime lire, aller au cinéma, jouer de la guitare et voyager.
 
 
 ```
