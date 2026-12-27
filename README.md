@@ -51,19 +51,15 @@
 
 ```yaml
 
-👨‍💻 Développeur web et mobile basé à **Cotonou, au Bénin**, je conçois des applications modernes, performantes et agréables à utiliser.
-
 ### Ce que je fais
 
-- 🌐 Développement web avec **React, Next.js et Angular**
-- 📱 Applications mobiles avec **Flutter et Dart**
-- ⚙️ Backend et API avec **NestJS, Laravel et Django**
-- 🛠️ Qualité du code, architecture logicielle et automatisation des déploiements
+- Développement web avec React, Next.js et Angular
+- Applications mobiles avec Flutter et Dart
+- Backend et API avec NestJS, Laravel et Django
+- Qualité du code, architecture logicielle et automatisation des déploiements
 
-🎓 Titulaire d’une **licence en informatique** à **UATM Gasa Formation**, je continue à apprendre en réalisant des projets.
-
-🎸 En dehors du code, j’aime lire, aller au cinéma, jouer de la guitare et voyager.
-
+Je continue à apprendre en réalisant des projets.
+En dehors du code, j’aime lire, aller au cinéma, jouer de la guitare et voyager.
 
 ```
 <hr/>
